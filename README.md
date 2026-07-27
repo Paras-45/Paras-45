@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **paraskangle007@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me  www.linkedin.com/in/paras-kangle-9715032a1
 <p align="left">
 </p>
 
